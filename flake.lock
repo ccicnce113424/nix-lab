@@ -56,11 +56,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795989296,
-        "narHash": "sha256-8FbjShKNEQJI2XhAAf6h4DvulITf1BP1UKPY4RhnAZg=",
+        "lastModified": 1796075089,
+        "narHash": "sha256-n9QPluXAt1ucAgUMIvTleUFpbUZS6O/ZUoAA/eB9DFg=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "c0ae0cdf05e786495f7226892bba8f7b6d490ad0",
+        "rev": "a6a76f892ddc43709b6c59ea8318411a3b5a4b97",
         "type": "github"
       },
       "original": {
